@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "name": "comunidades_chiquitania",
+  "description": "Centros poblados de referencia de la Chiquitania. Coordenadas aproximadas (centro urbano); afinar con datos oficiales del INE o de los municipios.",
+  "features": [
+    { "type": "Feature", "properties": { "nombre": "San Ignacio de Velasco", "municipio": "San Ignacio de Velasco" }, "geometry": { "type": "Point", "coordinates": [-60.96, -16.37] } },
+    { "type": "Feature", "properties": { "nombre": "Concepción", "municipio": "Concepción" }, "geometry": { "type": "Point", "coordinates": [-62.03, -16.13] } },
+    { "type": "Feature", "properties": { "nombre": "San José de Chiquitos", "municipio": "San José de Chiquitos" }, "geometry": { "type": "Point", "coordinates": [-60.75, -17.85] } },
+    { "type": "Feature", "properties": { "nombre": "Roboré", "municipio": "Roboré" }, "geometry": { "type": "Point", "coordinates": [-59.76, -18.33] } },
+    { "type": "Feature", "properties": { "nombre": "San Matías", "municipio": "San Matías" }, "geometry": { "type": "Point", "coordinates": [-58.40, -16.36] } },
+    { "type": "Feature", "properties": { "nombre": "San Rafael de Velasco", "municipio": "San Rafael" }, "geometry": { "type": "Point", "coordinates": [-60.67, -16.79] } },
+    { "type": "Feature", "properties": { "nombre": "San Miguel de Velasco", "municipio": "San Miguel de Velasco" }, "geometry": { "type": "Point", "coordinates": [-60.98, -16.70] } },
+    { "type": "Feature", "properties": { "nombre": "San Antonio de Lomerío", "municipio": "San Antonio de Lomerío" }, "geometry": { "type": "Point", "coordinates": [-61.84, -16.76] } }
+  ]
+}
